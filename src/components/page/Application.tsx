@@ -213,7 +213,8 @@ export const ThreeDBeadsAbout = () => {
               <br />
               3Dbeads模様(仮称)は平面を組み合わせ3Dモデルを作ると自動で組み立てられる様に調整し図面として出力するアプリです。
               <br />
-              開発中!!
+                          {/* 開発中!! */}
+                          UXが納得のいく出来にならなかったため開発中止
             </p>
           </Col>
           <Col lg={6} xs={12}>
@@ -444,14 +445,14 @@ export const Amoyo = () => {
           />
         </Col>
 
-        <Col lg={6} xs={12} className="mt-3">
+        <Col lg={4} xs={12} className="mt-3">
           <YouTube videoUrl="https://www.youtube.com/embed/irYt3B7l8yg?si=vcrWUxv9iwcVQNr2" />
         </Col>
-        <Col lg={6} xs={12} className="mt-3">
+        <Col lg={4} xs={12} className="mt-3">
           <YouTube videoUrl="https://www.youtube.com/embed/jlTirMhZtMI?si=JfINkhomV8M_WaoG" />
         </Col>
 
-        <Col lg={6} xs={12} className="mt-3">
+        <Col lg={4} xs={12} className="mt-3">
           <YouTube videoUrl="https://www.youtube.com/embed/6nUVJZCijBw?si=-_75-e2PaOVEOkHS" />
         </Col>
 
