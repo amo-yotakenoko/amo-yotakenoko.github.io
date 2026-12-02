@@ -571,30 +571,54 @@ export const PompomPattern = () => {
 
       {/* Section: ワークショップ */}
       <Row className="py-4 align-items-center border-top">
-        <Col xs={12}>
-          <h2>ワークショップを行いました!</h2>
-          <p>
-            JimoKidsフェスティバル2025にてオリジナルのぽんぽんをアプリを使って作ってもらうワークショップを行いました。
+        {/* <Col xs={12}>
+          <h2></h2>
+          <p className="mb-0">
+            JimoKidsフェスティバル2025&としまっ子フェス2026にてオリジナルのぽんぽんをアプリを使って作ってもらうワークショップを行いました。
           </p>
+        </Col> */}
+
+        <Col xs={12} className="mt-5">
+                  <h4>JimoKidsフェスティバル2025でワークショップを行いました!</h4>
         </Col>
-        <Col lg={6} xs={12}>
+        <Col lg={6} xs={12} className="mt-3">
           <img
             src="/images/pompom_pattern/workshop1.jpg"
-            alt="ワークショップの様子"
+            alt="2025ワークショップの様子"
             className="img-fluid rounded-lg"
           />
         </Col>
-        <Col lg={6} xs={12}>
+        <Col lg={6} xs={12} className="mt-3">
           <img
             src="/images/pompom_pattern/workshop2.jpg"
-            alt="ワークショップの様子"
+            alt="2025ワークショップの様子"
+            className="img-fluid rounded-lg"
+          />
+        </Col>
+
+        <Col xs={12} className="mt-5">
+         <h4>としまっ子フェス2026でワークショップを行いました!</h4> 
+        </Col>
+        <Col lg={6} xs={12} className="mt-3">
+          <img
+            src="/images/pompom_pattern/workshop2_1.jpg"
+            alt="2026ワークショップの様子"
+            className="img-fluid rounded-lg"
+          />
+        </Col>
+        <Col lg={6} xs={12} className="mt-3">
+          <img
+            src="/images/pompom_pattern/2026/2026_summary.jpg"
+            alt="2026ワークショップの様子"
             className="img-fluid rounded-lg"
           />
         </Col>
       </Row>
 
       {/* Section: ぽんぽんとは */}
-      <Row className="py-4 align-items-center border-top">
+          <Row className="py-4 align-items-center border-top">
+              <Col md={12}>
+                <h1>プロジェクト内容</h1></Col>
         <Col md={6}>
           <h2>ぽんぽんとは</h2>
           <p>

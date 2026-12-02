@@ -251,6 +251,15 @@ const hardwares = [
   },
 ];
 
+export const projectContents: Record<string, React.ReactNode> = [
+  ...applications,
+  ...models,
+  ...hardwares,
+].reduce<Record<string, React.ReactNode>>((acc, item) => {
+  acc[item.id] = item.content;
+  return acc;
+}, {});
+
 const Contents: React.FC<ContentsProps> = ({ setModalContent }) => {
   return (
     <>

@@ -1,7 +1,19 @@
+import type { ReactNode } from "react";
 import { SectionTitle } from "./CommonComponents";
 
-function History() {
-  const achievements = [
+type Achievement = {
+  year: number;
+  title: string;
+  projectId?: string;
+  items: ReactNode[];
+};
+
+function History({
+  onOpenProject,
+}: {
+  onOpenProject?: (projectId: string) => void;
+}) {
+  const achievements: Achievement[] = [
     {
       year: 2015,
       title: "🕹️ タケノコを育てるゲーム",
@@ -15,6 +27,7 @@ function History() {
     {
       year: 2018,
       title: "🐱 編み物支援ツール",
+      projectId: "amo-yo",
       items: [
         <>
           🏆 whyプログラミングアワード2018 最優秀賞
@@ -31,6 +44,7 @@ function History() {
     {
       year: 2019,
       title: "🧶 編模様（あもーよ）イラスト手編み支援アプリ",
+      projectId: "amo-yo",
       items: [
         <>
           💪 2019年度未踏ジュニア採択 スーパークリエータ認定
@@ -44,6 +58,7 @@ function History() {
     {
       year: 2020,
       title: "🐰 動物ぽんぽんの模様を作るアプリケーションの開発",
+      projectId: "pomo-yo",
       items: [
         <>
           🏅 WISS 2020 萌芽発表賞
@@ -57,6 +72,7 @@ function History() {
     {
       year: 2022,
       title: "🤖 VirtualRobot",
+      projectId: "virtualrobot",
       items: [
         <>🥉 ゲームクリエイター甲子園 2022 U-18部門 総合賞 佳作</>,
         <>🥉 Unity ユースクリエイターカップ 2022 チャレンジ賞</>,
@@ -66,11 +82,13 @@ function History() {
       year: 2023,
       title:
         "🎨 ColorSeggester マンセル色立体とM&S色彩調和論を使用した色提案アプリ",
+      projectId: "colorSeggester",
       items: [<>👑 Hack U 都立産技高専 2023 最優秀賞</>],
     },
     {
       year: 2023,
       title: "🗿 VRによる美術鑑賞拡張のケーススタディ(共著)",
+      projectId: "shinomorivr",
       items: [
         <>
           📃 第28回バーチャルリアリティ学会大会にて論文発表
@@ -82,6 +100,7 @@ function History() {
     {
       year: 2024,
       title: "🦉 PomPomPattern ぽんぽん設計図ジェネレーター",
+      projectId: "pompom_pattern",
       items: [
         <>👑 U-22プログラミングコンテスト 経済産業大臣賞＜総合＞</>,
         <>🪢 JimoKidsフェスティバル2025 動物ぽんぽんを作ろうワークショップ</>,
@@ -90,6 +109,7 @@ function History() {
     {
       year: 2025,
       title: "🪜 Jetson Orin Nanoを使用した作業台と作業者の動作解析",
+      projectId: "sotuken",
       items: [
         <>🏟️ GOP FAIR 2024展示</>,
         <>🏆 第30回 電子情報通信学会東京支部学生会研究発表会 ジュニア奨励賞</>,
@@ -104,6 +124,7 @@ function History() {
     {
       year: 2025,
       title: "🏗️ BlenderとScratchを使用する仮想ロボット開発メタバース環境",
+      projectId: "virtualRobot4",
       items: [
         <>🕹️ Scratch Day 2025 in Tokyo 展示</>,
         <>
@@ -126,9 +147,19 @@ function History() {
       {achievements.map((ach, index) => (
         <div key={index} className="mb-4">
           <div className="md:ml-20 lg:ml-32 xl:ml-40 2xl:ml-48">
-            <h5 className=" text-lg md:text-xl font-bold mb-2 ">
-              {ach.year}: {ach.title}
-            </h5>
+            {ach.projectId && onOpenProject ? (
+              <button
+                type="button"
+                onClick={() => onOpenProject(ach.projectId!)}
+                className="text-lg md:text-xl font-bold mb-2 text-left underline decoration-dotted underline-offset-4 hover:text-mint"
+              >
+                {ach.year}: {ach.title}
+              </button>
+            ) : (
+              <h5 className=" text-lg md:text-xl font-bold mb-2 ">
+                {ach.year}: {ach.title}
+              </h5>
+            )}
 
             <div className="border-l-4 border-mint pt-1 ">
               {ach.items.map((item, itemIndex) => (

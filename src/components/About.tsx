@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
 import { History } from "./History";
+import { projectContents } from "./Contents";
 import { SectionTitle, Button } from "./CommonComponents";
 
 function About({
@@ -105,7 +106,15 @@ function About({
           <div className="flex justify-center mt-4">
             <Button
               text="History"
-              onClick={() => setModalContent(<History />)}
+              onClick={() =>
+                setModalContent(
+                  <History
+                    onOpenProject={(projectId) =>
+                      setModalContent(projectContents[projectId])
+                    }
+                  />
+                )
+              }
             />
           </div>
         </motion.div>

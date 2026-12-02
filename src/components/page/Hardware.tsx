@@ -141,36 +141,30 @@ export const LeatherKeyboard = () => {
       </Row>
 
       {/* 画像ギャラリー */}
-          <Row className="py-4 border-top align-items-center">
-                <Col md={4} className="mb-3 mb-md-0">
-          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
-            <img
-              src="/images/hardware/leatherKeyboard1.webp"
-              alt="レザークラフトキーボード"
-              className="h-full w-full object-cover"
-            />
-          </div>
+      <Row className="py-4 border-top align-items-center">
+        <Col md={4} className="mb-3 mb-md-0">
+          <img
+            src="/images/hardware/leatherKeyboard1.webp"
+            alt="レザークラフトキーボード"
+            className="aspect-[4/3] w-full rounded-lg object-cover"
+          />
         </Col>
 
         <Col md={4} className="mb-3 mb-md-0">
-          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
-            <img
-              src="/images/hardware/leatherKeyboard2.webp"
-              alt="レザークラフトキーボード"
-              className="h-full w-full object-cover"
-              loading="lazy"
-            />
-          </div>
+          <img
+            src="/images/hardware/leatherKeyboard2.webp"
+            alt="レザークラフトキーボード"
+            className="aspect-[4/3] w-full rounded-lg object-cover"
+            loading="lazy"
+          />
         </Col>
         <Col md={4}>
-          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
-            <img
-              src="/images/hardware/leatherKeyboardDemo.webp"
-              alt="レザークラフトキーボードのデモ"
-              className="h-full w-full object-cover"
-              loading="lazy"
-            />
-          </div>
+          <img
+            src="/images/hardware/leatherKeyboardDemo.webp"
+            alt="レザークラフトキーボードのデモ"
+            className="aspect-[4/3] w-full rounded-lg object-cover"
+            loading="lazy"
+          />
         </Col>
       </Row>
 
