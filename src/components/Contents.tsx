@@ -224,6 +224,12 @@ const models = [
 ];
 
 const hardwares = [
+    {
+     id: "leatherKeyboard",
+     src: "/thumbnail/letherKeyboard.jpg",
+     alt: "革製キーボード",
+     content: <Hardware.LeatherKeyboard />,
+   },
   {
     id: "PC",
     src: "/thumbnail/PC.jpg",
@@ -235,7 +241,8 @@ const hardwares = [
     src: "/thumbnail/tap.jpg",
     alt: "遠隔操作電源タップマシン",
     content: <Hardware.Tap />,
-  },
+    },
+  
   {
     id: "lightTracker",
     src: "/thumbnail/lightTracker.jpg",

@@ -119,3 +119,88 @@ export const LightTracker = () => {
     </Container>
   );
 };
+
+
+export const LeatherKeyboard = () => {
+  return (
+    <Container className="py-5">
+      {/* タイトル＋紹介 */}
+      <Row className="pb-4 align-items-center">
+        <Col lg={12}>
+          <div className="title">
+            <h1>レザークラフトキーボード</h1>
+            <h5> ??「Razerのキーボード持ってる?」<br/> 私「Lather(牛革)のキーボードなら作ったよ」</h5>
+          </div>
+          <p className="mt-3">
+                      レザークラフトに電子部品を差し込んで裏で空中配線して左手デバイスにしました
+                      <br />
+                      ガスケットマウント(キースイッチが固定されない)状態になるので打ち心地がよくなった気がします。
+          </p>
+        </Col>
+      
+      </Row>
+
+      {/* 画像ギャラリー */}
+          <Row className="py-4 border-top align-items-center">
+                <Col md={4} className="mb-3 mb-md-0">
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
+            <img
+              src="/images/hardware/leatherKeyboard1.webp"
+              alt="レザークラフトキーボード"
+              className="h-full w-full object-cover"
+            />
+          </div>
+        </Col>
+
+        <Col md={4} className="mb-3 mb-md-0">
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
+            <img
+              src="/images/hardware/leatherKeyboard2.webp"
+              alt="レザークラフトキーボード"
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+        </Col>
+        <Col md={4}>
+          <div className="aspect-[4/3] w-full overflow-hidden rounded-lg">
+            <img
+              src="/images/hardware/leatherKeyboardDemo.webp"
+              alt="レザークラフトキーボードのデモ"
+              className="h-full w-full object-cover"
+              loading="lazy"
+            />
+          </div>
+        </Col>
+      </Row>
+
+      {/* 詳しい記事 */}
+      <Row className="py-4 border-top">
+        <Col xs={12} className="d-flex justify-content-center">
+          <iframe
+            className="note-embed"
+            src="https://note.com/embed/notes/n0f965e8ee195"
+            style={{
+              border: 0,
+              display: "block",
+              width: "100%",
+              maxWidth: 494,
+              padding: 0,
+              margin: "10px 0px",
+              position: "static",
+              visibility: "visible",
+            }}
+            height={400}
+            title="レザークラフトキーボード"
+          />
+        </Col>
+      </Row>
+
+      {/* <div className="mt-4 text-center">
+        <Button variant="primary" className="moreButton">
+          詳しく見る
+        </Button>
+      </div> */}
+    </Container>
+  );
+};
