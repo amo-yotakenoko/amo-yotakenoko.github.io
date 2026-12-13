@@ -1,5 +1,6 @@
 import { Container, Row, Col } from "react-bootstrap";
 import YouTube from "../Youtube";
+import Tweet from "../Tweet";
 
 export const PC = () => {
   const items: [string, number][] = [
@@ -129,7 +130,7 @@ export const LeatherKeyboard = () => {
         <Col lg={12}>
           <div className="title">
             <h1>レザークラフトキーボード</h1>
-            <h5> ??「Razerのキーボード持ってる?」<br/> 私「Lather(牛革)のキーボードなら作ったよ」</h5>
+            <h5> ??「Razerのキーボード持ってる?」<br/> 私「Leather(牛革)のキーボードなら作ったよ」</h5>
           </div>
           <p className="mt-3">
                       レザークラフトに電子部品を差し込んで裏で空中配線して左手デバイスにしました
@@ -195,6 +196,70 @@ export const LeatherKeyboard = () => {
           詳しく見る
         </Button>
       </div> */}
+    </Container>
+  );
+};
+
+
+
+export const VrTeleoperation = () => {
+  return (
+    <Container className="py-5">
+      {/* タイトル＋紹介 */}
+      <Row className="pb-4 align-items-center">
+        <Col lg={12}>
+          <div className="title">
+            <h1>VRテレオペレーション試作</h1>
+            <h5>VRから6軸ロボット2台を操縦</h5>
+          </div>
+        </Col>
+      </Row>
+
+      <Row className="py-4 border-top align-items-center">
+        
+        <Col md={6}>
+          <img
+            src="/images/hardware/VrRobot/freecad.jpg"
+            alt="FreeCADで設計した卓上ロボット"
+            className="aspect-[16/9] w-full rounded-lg object-cover"
+            loading="lazy"
+          />
+          <p className="mt-2 text-center text-gray-600">FreeCADで設計</p>
+              </Col>
+                 <Col md={6}>
+          <img
+            src="/images/hardware/VrRobot/caption.jpg"
+            alt="ロボット本体"
+            className="aspect-[16/9] w-full rounded-lg object-cover"
+            loading="lazy"
+          />
+          <p className="mt-2 text-center text-gray-600">3Dプリンタで出力して組み立て</p>
+        </Col>
+          </Row>
+          
+          <Col md={12} className="mb-3 mb-md-0">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/ne75_5S30LA?si=8tuJcCDaUMAbhD9Q"
+            title="YouTube video player"
+            frameBorder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="aspect-[16/9] w-full rounded-lg h-auto"
+          />
+        </Col>
+
+      <Row className="py-4 border-top">
+        <Col md={6} className="mb-3 mb-md-0">
+                  <Tweet url="https://x.com/takenok58914745/status/2109435126623117553" />
+                  最初はMediaPipeを使ってVtuberを現実世界に出せないかの試作だった
+        </Col>
+        <Col md={6}>
+          <Tweet url="https://x.com/takenok58914745/status/2132108535265992873" />
+        </Col>
+      </Row>
     </Container>
   );
 };

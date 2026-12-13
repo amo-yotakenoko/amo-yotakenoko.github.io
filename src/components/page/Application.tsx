@@ -471,13 +471,13 @@ export const Amoyo = () => {
   );
 };
 
-export const ColorSeggester = () => {
+export const ColorSuggester = () => {
   return (
     <Container>
       <Row className="g-0">
         <Col lg={6} xs={12}>
           <div className="title">
-            <h1>ColorSeggester</h1>
+            <h1>ColorSuggester</h1>
           </div>
           {/* <h4>マンセル色立体とM&S色彩調和論を使った色提案ウェブアプリ</h4> */}
 

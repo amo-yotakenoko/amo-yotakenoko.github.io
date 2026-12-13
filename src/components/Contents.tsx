@@ -69,10 +69,10 @@ const applications = [
     ),
   },
   {
-    id: "colorSeggester",
+    id: "colorSuggester",
     src: "/thumbnail/colorSeggester.jpg",
-    alt: "colorSeggester",
-    content: <Application.ColorSeggester />,
+    alt: "ColorSuggester",
+    content: <Application.ColorSuggester />,
     explanation: (
       <>
         <div>👑 Hack U 都立産技高専 2023 最優秀賞</div>
@@ -123,7 +123,7 @@ const applications = [
 
 const models = [
   {
-    id: "hirumasika",
+    id: "kameoka",
     src: "/thumbnail/kameoka.jpg",
     alt: "旧亀岡家住宅",
     content: <Model.Kameoka />,
@@ -224,6 +224,12 @@ const models = [
 ];
 
 const hardwares = [
+      {
+     id: "vrRobot",
+     src: "/thumbnail/VrRobot.jpg",
+     alt: "VRテレオペレーション試作",
+     content: <Hardware.VrTeleoperation />,
+   },
     {
      id: "leatherKeyboard",
      src: "/thumbnail/letherKeyboard.jpg",

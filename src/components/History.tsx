@@ -81,8 +81,8 @@ function History({
     {
       year: 2023,
       title:
-        "🎨 ColorSeggester マンセル色立体とM&S色彩調和論を使用した色提案アプリ",
-      projectId: "colorSeggester",
+        "🎨 ColorSuggester マンセル色立体とM&S色彩調和論を使用した色提案アプリ",
+      projectId: "colorSuggester",
       items: [<>👑 Hack U 都立産技高専 2023 最優秀賞</>],
     },
     {
